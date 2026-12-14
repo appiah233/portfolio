@@ -80,7 +80,7 @@ export default function Page() {
                 My work connects enterprise IT with software engineering. I bring experience in Microsoft 365 administration, Exchange Online support, identity and access management, and workflow automation to the applications and AI agents I build.
               </p>
               <p>
-                My Microsoft identity and access management certification supports a practical approach to secure, useful systems. Whether you need help with an existing Microsoft environment or a new web application, I start with the problem, agree on the scope, and build toward a clear outcome.
+                I earned the Microsoft Certified: Cybersecurity Architect Expert credential in December 2026, building on my Microsoft identity and access management certification. Whether you need help with an existing Microsoft environment or a new web application, I start with the problem, agree on the scope, and build toward a clear outcome.
               </p>
             </div>
           </div>
@@ -125,7 +125,7 @@ export default function Page() {
       <section id="certification" className="section certification" aria-labelledby="cert-title">
         <div className="wrap cert-grid">
           <div>
-            <p className="eyebrow">Certification / Microsoft</p>
+            <p className="eyebrow">Certifications / Microsoft</p>
             <h2 id="cert-title" className="display">Identity.<br /><span>Access.</span><br />Trust.</h2>
           </div>
           <div className="cert-detail">
@@ -133,7 +133,7 @@ export default function Page() {
               <article key={certification.id}>
                 <span className="eyebrow">{certification.issuer} certification</span>
                 <h3>{certification.name}</h3>
-                <p>Supporting my work in user access, authentication, and identity governance across Microsoft environments.</p>
+                <p>{certification.description}</p>
               </article>
             ))}
           </div>
