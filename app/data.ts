@@ -14,6 +14,7 @@ type Project = {
 type Certification = {
   issuer: string
   name: string
+  description: string
   id: string
 }
 
@@ -103,7 +104,16 @@ export const PROJECTS: Project[] = [
 export const CERTIFICATIONS: Certification[] = [
   {
     issuer: 'Microsoft',
+    name: 'Microsoft Certified: Cybersecurity Architect Expert',
+    description:
+      'Earned December 2026 (SC-100). Covers designing security solutions across identity, infrastructure, applications, and data.',
+    id: 'cert-microsoft-cybersecurity-architect-expert',
+  },
+  {
+    issuer: 'Microsoft',
     name: 'Identity and Access Management (IAM)',
+    description:
+      'Supports my work in user access, authentication, and identity governance across Microsoft environments.',
     id: 'cert-microsoft-iam',
   },
 ]

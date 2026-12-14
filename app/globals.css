@@ -683,6 +683,8 @@ button, a {
 }
 
 .cert-detail {
+  display: grid;
+  gap: 28px;
   border-left: 2px solid var(--accent);
   padding-left: 24px;
 }
